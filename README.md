@@ -11,3 +11,7 @@
 4.最终的目的在于使得某个用户在不凭借中心服务器的带宽的情况下，可以做到对外部进行32k~64k/s左右的广播
 
 5.拓扑结构是一个树形网络，总是从叶子节点选取新的中继节点以简化问题
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
